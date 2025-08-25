@@ -1,0 +1,28 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "contact": "Contact",
+        "privacy": "Privacy"
+    },
+    "hero": {
+        "title": "Find Your",
+        "titleHighlight": "Dream Home",
+        "location": "in Iraq",
+        "subtitle": "Discover premium properties with Iraq's most trusted real estate agency",
+        "browseProperties": "Browse Properties",
+        "downloadApp": "Download App"
+    },
+    "footer": {
+        "description": "Licensed real estate agency in Baghdad, Iraq",
+        "address": "Baghdad, Al-Qadisiyah, Near Qahtan Square",
+        "buildingInfo": "Building 484/3, Floor 2, Office 7",
+        "quickLinks": "Quick Links",
+        "downloadApp": "Download App",
+        "appStore": "App Store",
+        "googlePlay": "Google Play",
+        "appStoreText": "Download on the",
+        "googlePlayText": "Get it on",
+        "copyright": "2025 Shanashel. All rights reserved."
+    }
+}
